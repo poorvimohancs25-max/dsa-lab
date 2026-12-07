@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1796614458 source:c:\users\admin\desktop\dslab\infixtopostfix\main.c
+	<stdio.h>
+	<ctype.h>
+
